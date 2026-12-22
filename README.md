@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=hello+and+welcome+to+theBedouinByte!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=theBedouinByte+is+here.)](https://git.io/typing-svg)
 
 # 👋 Hi, I'm Ibrahim (aka theBedouinByte)
 
@@ -20,7 +20,7 @@
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=heema-sec-hash&theme=dark)
 
 ## 📝 Always Learning. Always Building. Always Documenting.
-"From zero to something — one command at a time."
+"From zero to something - one command at a time."
 
 ## 🌍 Connect With Me
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.com/users/1181632947762253924)
