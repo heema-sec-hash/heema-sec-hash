@@ -10,9 +10,9 @@
 
 | Project | Description | Skills |
 |---------|-------------|--------|
-| [System Info Collector](https://github.com/heema-sec-hash/security-learning/tree/main/projects/1_system_info) | Bash script for system enumeration | `#bash` `#linux` `#automation` |
-| [Log Parser](https://github.com/heema-sec-hash/security-learning/tree/main/projects/2_log_parser) | Bash script for log analysis and threat detection | `#bash` `#grep` `#awk` `#security` |
-| [HTTP Health Checker](https://github.com/heema-sec-hash/security-learning/tree/main/projects/3_http_health_checker) | Website status monitoring with curl | `#bash` `#curl` `#http` |
+| [System Info Collector](portfolio_projects/01_System Info Collector) | Bash script for system enumeration | `#bash` `#linux` `#automation` |
+| [Log Parser](portfolio_projects/02_Security Log Parser) | Bash script for log analysis and threat detection | `#bash` `#grep` `#awk` `#security` |
+| [HTTP Health Checker](portfolio_projects/03_HTTP Health Checker) | Website status monitoring with curl | `#bash` `#curl` `#http` |
 
 ---
 
